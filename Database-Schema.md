@@ -7,6 +7,10 @@ User
 | password digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, indexed, unique 	|
 
+has_one portfolio
+has_many companies through portfolio
+has_many watchlists
+
 
 Company
 
@@ -25,6 +29,11 @@ Company
 | collection_id 	| ??        	| ??                        	|
 | watchlist_id  	| ??        	| ??                        	|
 
+belongs_to portfolio
+belongs_to user through portfolio
+belongs_to collection 
+belongs_to watchlist
+has_many newsitems
 
 WatchList
 
@@ -34,6 +43,8 @@ WatchList
 | companies_list 	| ??        	| ??                    	|
 | user_id        	| integer   	| not null, foreign key 	|
 
+has_many companies
+belongs_to user
 
 Collection
 
@@ -43,6 +54,7 @@ Collection
 | name           	| string    	| not null              	|
 | companies_list 	| ??        	| ??                    	|
 
+has_many companies
 
 News Item
 
@@ -54,8 +66,15 @@ News Item
 | body        	| string    	| not null              	|
 | company_id  	| integer   	| not null              	|
 
+belongs_to company
 
+Portfolio 
 
+| column_name    	| data_type 	| details               	|
+|----------------	|-----------	|-----------------------	|
+| id             	| integer   	| not null, primary key 	|
+| companies_list 	| ??        	| ??                    	|
+| user_id        	| integer   	| not null, foreign_key 	|
 
-
-
+belongs_to user
+has_many companies
