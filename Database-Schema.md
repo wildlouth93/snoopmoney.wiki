@@ -10,19 +10,21 @@ User
 
 Company
 
-| column name   	| data type 	| details               	|
-|---------------	|-----------	|-----------------------	|
-| id            	| integer   	| not null, primary key 	|
-| company_name  	| string    	| not null              	|
-| price         	| integer   	| not null              	|
-| about         	| string    	| not null              	|
-| CEO           	| string    	|                       	|
-| Employees     	| integer   	| not null              	|
-| Headquarters  	| string    	| not null              	|
-| Founded       	| integer   	| not null              	|
-| owner_id      	| integer   	| not null, indexed     	|
-| collection_id 	| ??        	| ??                    	|
-| watchlist_id  	| ??        	| ??                    	|
+| column name   	| data type 	| details                   	|
+|---------------	|-----------	|---------------------------	|
+| id            	| integer   	| not null, primary key     	|
+| company_name  	| string    	| not null                  	|
+| symbol        	| string    	| not null, indexed, unique 	|
+| price         	| integer   	| not null                  	|
+| about         	| string    	| not null                  	|
+| CEO           	| string    	|                           	|
+| Employees     	| integer   	| not null                  	|
+| Headquarters  	| string    	| not null                  	|
+| Founded       	| integer   	| not null                  	|
+| owner_id      	| integer   	| not null, indexed         	|
+| collection_id 	| ??        	| ??                        	|
+| watchlist_id  	| ??        	| ??                        	|
+
 
 
 
