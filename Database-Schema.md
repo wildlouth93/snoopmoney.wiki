@@ -21,7 +21,7 @@ Company
 | Employees     	| integer   	| not null                  	|
 | Headquarters  	| string    	| not null                  	|
 | Founded       	| integer   	| not null                  	|
-| owner_id      	| integer   	| not null, indexed         	|
+| portfolio_id      	| integer   	| not null, indexed         	|
 | collection_id 	| ??        	| ??                        	|
 | watchlist_id  	| ??        	| ??                        	|
 
