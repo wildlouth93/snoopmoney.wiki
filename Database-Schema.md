@@ -43,11 +43,7 @@ Collection
 | name           	| string    	| not null              	|
 | companies_list 	| ??        	| ??                    	|
 
-| column_name    	| data_type 	| details               	|
-|----------------	|-----------	|-----------------------	|
-| id             	| integer   	| not null, primary key 	|
-| name           	| string    	| not null              	|
-| companies_list 	| ??        	| ??                    	|
+
 
 
 
