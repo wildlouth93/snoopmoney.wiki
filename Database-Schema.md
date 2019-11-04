@@ -44,6 +44,18 @@ Collection
 | companies_list 	| ??        	| ??                    	|
 
 
+News Item
+
+| column_name 	| data_type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| title       	| string    	| not null              	|
+| author      	| string    	| not null              	|
+| body        	| string    	| not null              	|
+| company_id  	| integer   	| not null              	|
+
+
+
 
 
 
