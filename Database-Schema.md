@@ -26,5 +26,11 @@ Company
 | watchlist_id  	| ??        	| ??                        	|
 
 
+WatchList
+| column_name    	| data_type 	| details               	|
+|----------------	|-----------	|-----------------------	|
+| id             	| integer   	| not null, primary key 	|
+| companies_list 	| ??        	| ??                    	|
+| user_id        	| integer   	| not null, foreign key 	|
 
 
