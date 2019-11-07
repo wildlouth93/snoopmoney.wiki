@@ -1,4 +1,5 @@
 {
+  {
   entitites: {
     users: {
       id: 1, 
@@ -39,5 +40,11 @@
       companies_list: [2,7,12,14],
       user_id: 1
     }
+  },
+  session: {
+    id: 1
+  },
+  errors: {
+    session: []
   }
 }
