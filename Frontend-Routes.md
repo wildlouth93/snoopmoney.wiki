@@ -19,7 +19,7 @@ The following routes, defined in App, will render components between NavBar/Sear
 *stocks/stock
 * * company info
 
-* news/stock
+*news/stock
 * * company news 
 
 ????
