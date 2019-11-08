@@ -1,5 +1,4 @@
-
-HTML
+```HTML
 GET / StaticPagesController#root
 
 API Endpoints
@@ -26,6 +25,7 @@ GET stocks/:stockId
 
 collections
 GET collections/:category
+```
 
 watchlist
 GET account/watchlist ???
