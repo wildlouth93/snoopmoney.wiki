@@ -10,8 +10,8 @@
 | password_digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, indexed, unique 	|
 
-has_many watchLists
-has_many holdings
+### has_many watchLists
+### has_many holdings
 
 #Holding
 | column_name 	| data_type 	| details               	|
@@ -22,8 +22,8 @@ has_many holdings
 | num_shares  	| integer   	| not null              	|
 | cost_basis  	| $$ ???    	| not null              	|
 
-belongs_to user 
-belongs_to company?
+### belongs_to user 
+### belongs_to company?
 
 # WatchList
 
