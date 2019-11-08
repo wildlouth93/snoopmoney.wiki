@@ -10,10 +10,10 @@
 | password_digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, indexed, unique 	|
 
-### has_many watchLists
-### has_many holdings
+has_many watchLists
+has_many holdings
 
-#Holding
+# Holding
 
 | column_name 	| data_type 	| details               	|
 |-------------	|-----------	|-----------------------	|
