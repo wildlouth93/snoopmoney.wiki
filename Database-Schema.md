@@ -23,7 +23,7 @@ has_many holdings
 | cost_basis  	| $$ ???    	| not null              	|
 
 belongs_to user 
-belongs_to company?? 
+belongs_to company?
 
 # WatchList
 
