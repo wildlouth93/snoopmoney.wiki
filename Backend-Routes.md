@@ -14,7 +14,7 @@
 
 ## watchlist
 * **GET** /api/watchlists -- returns watchlist
-* **POST **/api/watchlists -- create new watchlist
+* **POST** /api/watchlists -- create new watchlist
 * **GET** /api/watchlists/:watchlistID -- shows individual watchlist
 
 ## holdings
