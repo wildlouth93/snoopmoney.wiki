@@ -35,4 +35,5 @@
 | user_id        	| integer   	| not null, foreign key 	|
 
 * belongs_to user
+* has_many companies
 
