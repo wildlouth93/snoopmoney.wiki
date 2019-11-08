@@ -22,9 +22,6 @@
 | num_shares  	| integer   	| not null              	|
 | cost_basis  	| $$ ???    	| not null              	|
 
-### belongs_to user 
-### belongs_to company?
-
 # WatchList
 
 | column_name    	| data_type 	| details               	|
