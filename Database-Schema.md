@@ -1,13 +1,16 @@
-User
+# User
 
-| column name     	| data type 	| details                   	|
+| column_name     	| data_type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
 | id              	| integer   	| not null, primary key     	|
-| username        	| string    	| not null, indexed, unique 	|
-| password digest 	| string    	| not null                  	|
+| email           	| string    	| not null, indexed, unique 	|
+| first_name      	| string    	| not null                  	|
+| last_name       	| string    	| not null                  	|
+| account_balance 	| ???       	| not null                  	|
+| password_digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, indexed, unique 	|
 
-WatchList
+# WatchList
 
 | column_name    	| data_type 	| details               	|
 |----------------	|-----------	|-----------------------	|
