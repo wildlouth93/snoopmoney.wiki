@@ -6,7 +6,7 @@
 | email           	| string    	| not null, indexed, unique 	|
 | first_name      	| string    	| not null                  	|
 | last_name       	| string    	| not null                  	|
-| account_balance 	| $$ ???       	| not null                  	|
+| account_balance 	| float       	| not null                  	|
 | password_digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, indexed, unique 	|
 
